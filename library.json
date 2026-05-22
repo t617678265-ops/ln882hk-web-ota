@@ -1,0 +1,8 @@
+{
+    "name": "WebOTA",
+    "version": "1.0.0",
+    "description": "Локальный модуль беспроводного обновления прошивки UF2/BIN для чипов LN882HK под фреймворком LibreTiny",
+    "keywords": "ota, webserver, uf2, bin, ln882hk, libretiny",
+    "frameworks": "arduino",
+    "platforms": "libretiny"
+}
