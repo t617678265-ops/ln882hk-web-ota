@@ -16,7 +16,7 @@
 
 ```ini
 lib_deps =
-    https://github.com
+    https://github.com/t617678265-ops/ln882hk-web-ota.git
 ```
 При первой компиляции среда VS Code сама автоматически скачает модуль из интернета [INDEX].
 
